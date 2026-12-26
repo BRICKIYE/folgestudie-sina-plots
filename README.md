@@ -11,4 +11,6 @@ Die Daten in den Grafiken sind erzeugt, nicht echt.
 
 Datenquellen:
 - Trinkgeld: `tips` (Bryant & Smith, 1995), über seaborn-data bzw. reshape2.
-- Stimmung (0–3): `small.msq` aus dem R-Paket psych (Revelle & Anderson, 1998), feste Zufallsauswahl von 60 Personen.
+- Ruhepuls: `survey` aus dem R-Paket MASS (Venables & Ripley, 2002), Befragung von Studierenden der University of Adelaide.
+
+Erzeugt mit `echt/make_stimuli_echt.py`.
