@@ -14,3 +14,11 @@ Datenquellen:
 - Ruhepuls: `survey` aus dem R-Paket MASS (Venables & Ripley, 2002), Befragung von Studierenden der University of Adelaide.
 
 Erzeugt mit `echt/make_stimuli_echt.py`.
+
+## Version 3 (final): Erdbeben und Trinkgeld (Ordner `v3/`)
+
+- Erdbeben: `quakes` (R-Paket datasets), Erdbeben vor Fidschi seit 1964; feste Zufallsauswahl von je 100 Beben pro Stärkeklasse.
+- Trinkgeld: `tips` (Bryant & Smith, 1995), Samstag und Sonntag.
+- Rekonstruktion wie bei Elhamdadi & Wilmer (2026): gleichmäßige Quantile einer Normalverteilung mit Mittelwert und SD der echten Daten; wo nötig Schiefe, damit keine Werte unter 0 entstehen.
+
+Erzeugt mit `v3/make_stimuli_v3.py`.
