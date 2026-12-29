@@ -22,7 +22,7 @@ THEMEN = {
         farben=["#3B6FB6", "#D1495B"], fuss="Jeder Punkt = ein Erdbeben · Linie = Gruppendurchschnitt",
         daten=[rng.choice(q[q.mag < 4.5].depth.to_numpy(float), 100, replace=False),
                rng.choice(q[q.mag >= 4.5].depth.to_numpy(float), 100, replace=False)]),
-    "B_trinkgeld": dict(titel="Trinkgeld in einem US-Restaurant nach Wochentag", ylabel="Trinkgeld in Dollar (Kaufkraft 2026)",
+    "B_trinkgeld": dict(titel="Trinkgeld in einem US-Restaurant nach Wochentag", ylabel="Trinkgeld in Dollar",
         gruppen=["Samstag", "Sonntag"], ylim=(0, 28), grenzen=(0, np.inf), methode="abgeschnitten",
         farben=["#E08E2B", "#2A9D8F"], fuss="Jeder Punkt = ein Tisch · Linie = Tagesdurchschnitt",
         daten=[np.round(t[t.day == d].tip.to_numpy(float) * FAKTOR, 2) for d in ("Sat", "Sun")]),
