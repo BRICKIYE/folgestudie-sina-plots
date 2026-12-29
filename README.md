@@ -22,3 +22,4 @@ Erzeugt mit `echt/make_stimuli_echt.py`.
 - Rekonstruktion wie bei Elhamdadi & Wilmer (2026): gleichmäßige Quantile einer Normalverteilung mit Mittelwert und SD der echten Daten; wo nötig Schiefe, damit keine Werte unter 0 entstehen.
 
 Erzeugt mit `v3/make_stimuli_v3.py`.
+- Trinkgeld-Update: Beträge mit dem US-Verbraucherpreisindex (CPI-U, Jahresdurchschnitt 1990 = 130,7 → Nov. 2026 = 336,040; Faktor ≈ 2,57) auf Kaufkraft 2026 umgerechnet. Rekonstruktion hier als bei 0 $ abgeschnittene Normalverteilung (statt schiefer Verteilung), Mittelwert und SD exakt gleich.
